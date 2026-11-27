@@ -58,6 +58,19 @@ export const PROJECTS = [
     platform: "Social · Promo",
     did: "AI-assisted visuals blended with hand edits — creative compositing, rhythm-matched cuts and a bold final look.",
   },
+  {
+    id: "work-04",
+    num: "04",
+    title: "Retail Promo Reel",
+    category: "Promotional video / Retail store",
+    desc: "A store walkthrough that makes people want to visit.",
+    poster: pub("/assets/posters/work-04.jpg"),
+    preview: pub("/assets/videos/work-04-promo-reel.mp4"),
+    full: pub("/assets/videos/work-04-promo-reel-full.mp4"),
+    type: "Promotional video / Retail store",
+    platform: "Instagram Reels · Facebook",
+    did: "A hook-first store walkthrough for Day & Day Factory Outlet — branded section titles, a logo tag and quick cuts that show off every department.",
+  },
 ];
 
 export const SERVICES = [
