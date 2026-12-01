@@ -71,6 +71,19 @@ export const PROJECTS = [
     platform: "Instagram Reels · Facebook",
     did: "A hook-first store walkthrough for Day & Day Factory Outlet — branded section titles, a logo tag and quick cuts that show off every department.",
   },
+  {
+    id: "work-05",
+    num: "05",
+    title: "Animated Explainer Reel",
+    category: "Explainer / Motion graphics",
+    desc: "A talking-head explainer brought to life with animated scenes.",
+    poster: pub("/assets/posters/work-05.jpg"),
+    preview: pub("/assets/videos/work-05-explainer-reel.mp4"),
+    full: pub("/assets/videos/work-05-explainer-reel-full.mp4"),
+    type: "Explainer / Motion graphics",
+    platform: "Instagram Reels · YouTube Shorts",
+    did: "The CPSSP freelancing framework for Gyanirman — animated illustrations, a step-by-step progress tracker, word-synced Bengali captions and a clean branded ending.",
+  },
 ];
 
 export const SERVICES = [

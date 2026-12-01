@@ -28,6 +28,7 @@ Instagram Reels ✦ YouTube Shorts ✦ Long-form YouTube ✦ Podcast Clips ✦ P
 | 02 | Color Grading | Color grading / cinematic look | A cinematic grade that makes footage feel premium. |
 | 03 | AI Video Editing | AI-assisted creative edit | AI-assisted visuals blended into a hand-edited cut. |
 | 04 | Retail Promo Reel | Promotional video / Retail store | A store walkthrough that makes people want to visit. |
+| 05 | Animated Explainer Reel | Explainer / Motion graphics | A talking-head explainer brought to life with animated scenes. |
 
 **Under cards:** More work available on request →
 
